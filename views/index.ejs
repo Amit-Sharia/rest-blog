@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>All Posts</title>
+  <link rel="stylesheet" href="/index.css" />
+</head>
+
+<body>
+  <h1>All Posts</h1>
+
+  <% if (posts.length === 0) { %>
+    <p>No posts yet. <a href="/posts/new">Add one here</a>.</p>
+  <% } %>
+
+  <% for (let p of posts) { %>
+    <div class="post-box">
+      <h3>@<%= p.name %></h3>
+      <p><%= p.post %></p>
+
+      <div class="post-actions">
+        <a class="btn" href="/posts/<%= p.id %>">View Details</a>
+        <a class="btn" href="/posts/<%= p.id %>/edit">Edit</a>
+
+        <form method="POST" action="/posts/<%= p.id %>?_method=DELETE" class="inline-form">
+          <button class="danger-btn" type="submit" onclick="return confirm('Delete this post?')">
+            Delete
+          </button>
+        </form>
+      </div>
+    </div>
+  <% } %>
+
+  <br /><br />
+  <a class="btn" href="/posts/new">Add New Post</a>
+
+</body>
+</html>

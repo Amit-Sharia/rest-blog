@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f6f6;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.post-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.post-box h3 {
+  margin: 0 0 5px 0;
+  color: #444;
+}
+
+.post-box p {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 6px 12px;
+  background: #3498db;
+  color: white;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+
+.danger-btn {
+  padding: 6px 12px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.danger-btn:hover {
+  background: #c0392b;
+}
